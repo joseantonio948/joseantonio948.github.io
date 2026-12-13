@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* Contenedor principal */
+.container {
+    width: 90%;
+    max-width: 600px;
+}
+
+/* Tarjeta del reloj */
+.clock-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 25px;
+    padding: 45px 25px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Título */
+h1 {
+    font-size: 30px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+/* Subtítulo */
+.subtitle {
+    color: #b8c7dc;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* Reloj */
+.clock {
+    font-size: clamp(42px, 11vw, 75px);
+    font-weight: bold;
+    color: #00e5ff;
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px rgba(0, 229, 255, 0.5);
+    margin-bottom: 20px;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Fecha */
+.date {
+    font-size: 19px;
+    color: #ffffff;
+    text-transform: capitalize;
+}
+
+/* Separador */
+.separator {
+    width: 60%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 30px auto;
+}
+
+/* Botón */
+button {
+    background: #00bcd4;
+    color: #10202b;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00e5ff;
+    transform: scale(1.05);
+}
+
+/* Pie de página */
+.footer {
+    color: #aab8ca;
+    font-size: 12px;
+    margin-top: 35px;
+}
+
+/* Diseño para móviles */
+@media (max-width: 480px) {
+    .clock-card {
+        padding: 35px 15px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .date {
+        font-size: 16px;
+    }
+}
